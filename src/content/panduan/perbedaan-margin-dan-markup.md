@@ -2,6 +2,7 @@
 title: "Perbedaan Margin dan Markup dalam Jualan Online"
 description: "Beda margin dan markup, rumus konversinya, tabel markup ke margin, dan alasan markup 50% bisa berarti untung bersih jauh di bawah 50% setelah biaya."
 publishedAt: 2026-11-03
+updatedAt: 2026-12-17
 ---
 
 "Markup 50%" dan "margin 50%" terdengar sama, padahal hasilnya sangat berbeda. Banyak seller menentukan harga dengan
@@ -111,4 +112,5 @@ margin dari pendapatan setelah HPP, diskon, biaya marketplace, dan biaya per pes
 melihat margin bersih yang sebenarnya. Gratis, tanpa daftar akun, dan dihitung di browser Anda.
 
 Untuk melihat untung per pesanan dan per bulan, lanjutkan ke
-[Cara Menghitung Keuntungan Jualan Online](/panduan/cara-menghitung-keuntungan-jualan-online/).
+[Cara Menghitung Keuntungan Jualan Online](/panduan/cara-menghitung-keuntungan-jualan-online/), lalu hitung target
+penjualan bulanan di [Cara Menghitung BEP (Titik Impas) Online Shop](/panduan/cara-menghitung-bep-online-shop/).

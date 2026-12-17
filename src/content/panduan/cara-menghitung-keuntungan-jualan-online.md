@@ -2,7 +2,7 @@
 title: "Cara Menghitung Keuntungan Jualan Online"
 description: "Cara menghitung laba bersih jualan online per unit, per pesanan, dan per bulan setelah HPP, biaya marketplace, ongkir, kemasan, dan diskon, dengan contoh."
 publishedAt: 2026-11-03
-updatedAt: 2026-11-17
+updatedAt: 2026-12-17
 ---
 
 Omzet besar belum tentu untung besar. Dari setiap penjualan, ada modal produk, potongan marketplace, kemasan, ongkir
@@ -109,6 +109,8 @@ Angka bulanan yang paling akurat berasal dari pembukuan: uang yang benar-benar m
 
 - Menganggap omzet sebagai untung.
 - Lupa biaya per pesanan seperti kemasan, bubble wrap, dan subsidi ongkir.
+- Menghitung jumlah pesanan dari ingatan. Rekap pesanan dari semua channel di satu tempat; caranya ada di
+  [Cara Mengelola Pesanan Online Shop dari Banyak Channel](/panduan/cara-mengelola-pesanan-online-shop/).
 - Menghitung dari harga coret, bukan harga yang benar-benar dibayar setelah diskon penjual.
 - Mengurangi voucher yang ditanggung platform, padahal tidak mengurangi pendapatan Anda.
 - Mengira markup sama dengan margin. Bedanya dijelaskan di
