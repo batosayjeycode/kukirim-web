@@ -2,6 +2,7 @@
 title: "Cara Membuat Pembukuan Online Shop Sederhana"
 description: "Panduan pembukuan online shop untuk pemula: pisahkan uang usaha, catat transaksi per kategori, cocokkan saldo, dan baca laba bersih setiap bulan."
 publishedAt: 2026-10-29
+updatedAt: 2026-12-17
 ---
 
 Banyak online shop ramai pesanan, tetapi pemiliknya tidak tahu apakah usahanya benar-benar untung. Penyebabnya
@@ -116,7 +117,13 @@ bersih, dan margin per bulan yang terisi otomatis. File .xlsx ini bisa dibuka di
 dan kategorinya bisa Anda sesuaikan.
 
 Untuk menghitung laba per produk sebelum menjual, gunakan
-[Kalkulator Keuntungan](https://tools.kukirim.com/kalkulator-keuntungan/).
+[Kalkulator Keuntungan](https://tools.kukirim.com/kalkulator-keuntungan/). Jika laba bulanan belum cukup menutup biaya
+tetap seperti gaji dan sewa, hitung target penjualannya dengan
+[Cara Menghitung BEP (Titik Impas) Online Shop](/panduan/cara-menghitung-bep-online-shop/).
+
+Pemasukan di pembukuan berasal dari pesanan, jadi pastikan tidak ada yang terlewat. Rekap pesanan dari semua channel
+dengan [Cara Mengelola Pesanan Online Shop dari Banyak Channel](/panduan/cara-mengelola-pesanan-online-shop/), lalu cetak
+labelnya mengikuti [Cara Membuat dan Mencetak Label Pengiriman Paket](/panduan/cara-membuat-label-pengiriman-paket/).
 
 ## Yang perlu diingat
 
